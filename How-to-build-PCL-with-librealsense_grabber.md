@@ -1,11 +1,11 @@
 ### 0.Make sure you have installed librealsense and all the dependencies PCL needs
 * librealsense Installation guide: 
 
->>https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md
+    https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md
 
 * PCL Installation guide: 
 
->>https://github.com/huningxin/install_pcl_deps
+    https://github.com/huningxin/install_pcl_deps
 
 **Note:If you want to generate a local documentation for PCL**
 * $ sudo apt-get install doxygen graphviz sphinx3 python-pip
