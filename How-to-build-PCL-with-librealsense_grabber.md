@@ -27,6 +27,6 @@
 **4.Compile and build**
 * $ sudo make 
 
-**5.Check the doc and the librealsense_grabber_viewer**
+**5.Check the doc and the librealsense_viewer**
 * doc index.html can be found at **doc/doxygen/html/index.html**
 * viewer can be launched by **$ ./bin/pcl_librealsense_viewer**
