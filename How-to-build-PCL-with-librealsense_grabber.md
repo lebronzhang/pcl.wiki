@@ -2,7 +2,7 @@
 * librealsense Installation guide: https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md
 * PCL Installation guide: https://github.com/huningxin/install_pcl_deps
 
-**Note:if you want to Generate a local documentation for PCL**
+**Note:If you want to generate a local documentation for PCL**
 * $ sudo apt-get install doxygen graphviz sphinx3 python-pip
 * $ sudo pip install sphinxcontrib-doxylink
 
